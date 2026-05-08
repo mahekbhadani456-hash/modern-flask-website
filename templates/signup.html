@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}
+Signup Page
+{% endblock %}
+
+{% block content %}
+
+<h1>Create Account</h1>
+
+<form method="POST" action="/register">
+
+    <label>Username</label>
+    <input type="text" name="username" required>
+
+    <label>Password</label>
+    <input type="password" name="password" required>
+
+    <div class="btn-group">
+        <input type="submit" value="Signup">
+    </div>
+
+</form>
+
+{% endblock %}

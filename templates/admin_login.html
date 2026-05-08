@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}
+Admin Login
+{% endblock  %}
+
+{% block content %}
+
+<h1>Admin Login</h1>
+
+<form method="POST" action="/adminlogin">
+    <label>Username</label>
+    <input type="text" name="username" required>
+    
+    <label>Password</label>
+    <input type="password" name="password" required>
+
+    <div class="btn-group">
+        <input type="submit" value="login">
+    
+    </div>
+
+
+
+</form>
+{% endblock  %}

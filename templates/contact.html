@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+
+{% block title %}
+Contact Page
+{% endblock %}
+
+{% block content %}
+
+<section class="contact-page">
+
+    <!-- HERO -->
+
+    <div class="contact-hero">
+
+        <h1 class="typing">Contact Me</h1>
+
+        <p>
+            Have a project idea or want to work together?
+            Feel free to contact me anytime.
+        </p>
+
+    </div>
+
+    <!-- CONTACT CONTAINER -->
+
+    <div class="contact-container">
+
+        <!-- CONTACT INFO -->
+
+        <div class="contact-info">
+
+            <div class="info-card">
+
+                <h2>📧 Email</h2>
+
+                <p>mahek@gmail.com</p>
+
+            </div>
+
+            <div class="info-card">
+
+                <h2>📞 Phone</h2>
+
+                <p>+91 9876543210</p>
+
+            </div>
+
+            <div class="info-card">
+
+                <h2>📍 Location</h2>
+
+                <p>Surat, Gujarat, India</p>
+
+            </div>
+
+            <div class="social-links">
+
+                <a href="#">🌐</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">💼</a>
+
+            </div>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form">
+
+            <form method="POST" action="/sendmessage">
+
+                <label>Full Name</label>
+                <input type="text" name="name" placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+
+                <label>Subject</label>
+                <input type="text" name="subject" placeholder="Enter subject" required>
+
+                <label>Message</label>
+
+                <textarea
+                    name="message"
+                    rows="6"
+                    placeholder="Write your message..."
+                    required>
+                </textarea>
+
+                <div class="btn-group">
+
+                    <input type="submit" value="Send Message">
+
+                    <input type="reset" value="Reset">
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- GOOGLE MAP -->
+
+    <div class="map-section">
+
+        <iframe
+             src="https://www.google.com/maps?q=Ahmedabad,Gujarat&output=embed"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+{% endblock %}

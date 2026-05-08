@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}
+home page
+{% endblock  %}
+
+{% block content %}
+
+
+<section class="hero">
+    <h1>Welcome to My Flask Website</h1>
+    <p>Build amazing web applications using Flask & Python</p>
+
+    <a href="/login" class="hero-btn">Get Started</a>
+</section>
+
+<div class="cards">
+
+    <div class="card">
+        <h2>Fast</h2>
+        <p>Flask is lightweight and super fast.</p>
+    </div>
+
+    <div class="card">
+        <h2>Secure</h2>
+        <p>Create secure web applications easily.</p>
+    </div>
+
+    <div class="card">
+        <h2>Easy</h2>
+        <p>Perfect framework for beginners.</p>
+    </div>
+
+</div>
+<img src="https://picsum.photos/1200/400" class="banner">
+
+<h2 id="clock"></h2>
+
+<script>
+setInterval(() => {
+    const now = new Date();
+    document.getElementById("clock").innerHTML =
+    now.toLocaleTimeString();
+}, 1000);
+</script>
+
+<h2 class="typing">Learn Flask Development</h2>
+
+<div class="testimonial">
+    <p>"Best Flask Website Design"</p>
+    <h4>- Mahek</h4>
+</div>
+<section>
+    <h2>Contact Us</h2>
+    <p>Email: mahekbhadani456@gmail.com</p>
+</section>
+
+{% endblock  %}

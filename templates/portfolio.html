@@ -1,0 +1,219 @@
+{% extends "base.html" %}
+
+{% block title %}
+Portfolio Page
+{% endblock %}
+
+{% block content %}
+
+<section class="portfolio-page">
+
+    <!-- HERO SECTION -->
+
+    <div class="portfolio-hero">
+
+        <h1 class="typing">My Portfolio</h1>
+
+        <p>
+            Welcome to my developer portfolio.
+            Here are some of my Flask, Python and Web Development projects.
+        </p>
+
+    </div>
+
+    <!-- STATISTICS -->
+
+    <div class="portfolio-stats">
+
+        <div class="stat-card">
+            <h2>10+</h2>
+            <p>Projects Completed</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>5+</h2>
+            <p>Flask Applications</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>100%</h2>
+            <p>Responsive Design</p>
+        </div>
+
+    </div>
+
+    <!-- PROJECT SECTION -->
+
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="portfolio-grid">
+
+        <!-- PROJECT 1 -->
+
+        <div class="project-card">
+
+            <img src="https://picsum.photos/500/300?1" class="project-image">
+
+            <div class="project-content">
+
+                <h2>Flask Login System</h2>
+
+                <p>
+                    User authentication system using Flask,
+                    Sessions and Jinja Templates.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Flask</span>
+                    <span>Python</span>
+                    <span>HTML</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="hero-btn">Live Demo</a>
+                    <a href="#" class="hero-btn">GitHub</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PROJECT 2 -->
+
+        <div class="project-card">
+
+            <img src="https://picsum.photos/500/300?2" class="project-image">
+
+            <div class="project-content">
+
+                <h2>Admin Dashboard</h2>
+
+                <p>
+                    Advanced admin panel with user management,
+                    dashboard and sessions.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Flask</span>
+                    <span>CSS</span>
+                    <span>Dashboard</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="hero-btn">Live Demo</a>
+                    <a href="#" class="hero-btn">GitHub</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PROJECT 3 -->
+
+        <div class="project-card">
+
+            <img src="https://picsum.photos/500/300?3" class="project-image">
+
+            <div class="project-content">
+
+                <h2>Portfolio Website</h2>
+
+                <p>
+                    Modern responsive portfolio website
+                    with advanced animations and glassmorphism.
+                </p>
+
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Responsive</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="hero-btn">Live Demo</a>
+                    <a href="#" class="hero-btn">GitHub</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PROJECT 4 -->
+
+        <div class="project-card">
+
+            <img src="https://picsum.photos/500/300?4" class="project-image">
+
+            <div class="project-content">
+
+                <h2>Contact Form</h2>
+
+                <p>
+                    Flask contact form with validations,
+                    modern UI and backend integration.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Forms</span>
+                    <span>Backend</span>
+                    <span>Validation</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="hero-btn">Live Demo</a>
+                    <a href="#" class="hero-btn">GitHub</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SKILLS -->
+
+    <section class="skills-area">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-box">
+                <h3>Frontend</h3>
+                <p>HTML, CSS, Responsive Design, Animations</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Backend</h3>
+                <p>Python, Flask, Authentication, Sessions</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Database</h3>
+                <p>SQLite, MySQL (Learning)</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT CTA -->
+
+    <section class="portfolio-contact">
+
+        <h2>Let's Work Together 🚀</h2>
+
+        <p>
+            Interested in working together?
+            Contact me for modern web development projects.
+        </p>
+
+        <a href="/contact" class="hero-btn">
+            Contact Me
+        </a>
+
+    </section>
+
+</section>
+
+{% endblock %}

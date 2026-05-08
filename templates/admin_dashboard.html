@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}
+Admin Dashboard
+{% endblock %}
+
+{% block content %}
+
+<h1>Admin Dashboard</h1>
+
+<h2>Registered Users</h2>
+
+{% for username, password in users.items() %}
+
+<div class="card">
+
+    <h3>{{ username }}</h3>
+
+    <p>Password: {{ password }}</p>
+
+    <a href="/delete/{{ username }}" class="hero-btn">
+        Delete User
+    </a>
+
+</div>
+
+<br>
+
+{% endfor %}
+
+<a href="/adminlogout" class="hero-btn">
+    Logout
+</a>
+
+{% endblock %}

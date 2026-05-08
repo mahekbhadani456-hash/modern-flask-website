@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% block title %}
+About Page
+{% endblock %}
+
+{% block content %}
+
+<section class="about-section">
+
+    <h1>About Our Website</h1>
+
+    <p class="about-text">
+        Welcome to our Flask website. This project is built using
+        Python, Flask, HTML, CSS and Jinja Templates.
+        Our goal is to create modern and responsive web applications.
+    </p>
+
+    <!-- About Cards -->
+
+    <div class="about-cards">
+
+        <div class="about-card">
+            <h2>🚀 Fast Development</h2>
+            <p>
+                Flask helps developers build web applications quickly
+                and efficiently.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h2>🔒 Secure</h2>
+            <p>
+                Modern security features protect user data and applications.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h2>💡 Easy To Learn</h2>
+            <p>
+                Flask is beginner friendly and simple to understand.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Skills -->
+
+    <div class="skills-section">
+
+        <h2>Our Skills</h2>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="progress">
+                <div class="progress-bar html"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="progress">
+                <div class="progress-bar css"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Flask</p>
+            <div class="progress">
+                <div class="progress-bar flask"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Team Section -->
+
+    <div class="team-section">
+
+        <h2>Our Team</h2>
+
+        <div class="team-cards">
+
+            <div class="team-card">
+                <img src="https://i.pravatar.cc/200?img=1">
+                <h3>Mahek</h3>
+                <p>Python Developer</p>
+            </div>
+
+            <div class="team-card">
+                <img src="https://i.pravatar.cc/200?img=2">
+                <h3>Parth</h3>
+                <p>Frontend Developer</p>
+            </div>
+
+            <div class="team-card">
+                <img src="https://i.pravatar.cc/200?img=3">
+                <h3>Neel</h3>
+                <p>Backend Developer</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
